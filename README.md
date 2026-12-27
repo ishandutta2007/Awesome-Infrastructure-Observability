@@ -1,7 +1,14 @@
-# Awesome-Infrastructure-Observability
-# Awesome-Infrastructure-Observability
+![Awesome Infrastructure Observability](assets/banner.svg)
 
-## Top Infrastructure Observability Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 📊 Awesome-Infrastructure-Observability
+
+## 🌐 Top Infrastructure Observability Ecosystem
 
 
 
@@ -29,7 +36,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
@@ -41,53 +48,63 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📈 Sector Overview & Market Dynamics
+
+The IT Infrastructure Monitoring (ITIM) market is estimated at **$6.98B–$9.31B in 2026** (within a broader **$10.47B–$11.71B** Observability Tools & Platforms market). The sector is **moderately fragmented**—driven by OpenTelemetry adoption, open-source stacks, and specialized point solutions—while **consolidating at the top** around unified enterprise platforms like Datadog, Dynatrace, and New Relic.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog](https://www.datadoghq.com/)** | Pro: **$15/host/month** (annual) or $18/host/month (on-demand); Enterprise: **$23/host/month** (annual); APM add-on from $31/host/month | **Free Forever**: up to **5 hosts** with **1-day metric retention**, core dashboards & unlimited users; **14-day free trial** for paid tiers | **~$4.28B TTM revenue** (~$4.52B 2026E) | Cloud-native teams wanting granular host/container billing with broad integration coverage |
+| **[Dynatrace](https://www.dynatrace.com/)** | Foundation & Discovery: **$0.01/host-hour** (~$7/mo); Infrastructure Monitoring: **$0.04/host-hour** (~$29/mo); Full-Stack: **$0.01/memory-GiB-hour** (~$58/mo per 8 GiB host); Containers: $0.002/pod-hour | **15-day free trial** (no credit card required; full-featured dedicated SaaS tenant; data retained up to 30 days post-trial) | **~$2.18B TTM revenue** (~$10B–$11B EV) | Enterprises wanting infrastructure observability integrated with full-stack APM under an annual commitment |
+| **[Site24x7](https://www.site24x7.com/)** | Starter/Web Uptime: **$9–$10/month** (annual); All-in-one infrastructure/APM plans from **$42+/month** | **Free Forever**: up to **50 resources** (websites/servers) with instant downtime email alerts | **~$1.5B+ annual revenue** (Zoho Corp; ~$12B+ est. valuation) | SMBs and MSPs needing website uptime, server monitoring, and APM in one platform |
+| **[SolarWinds](https://www.solarwinds.com/)** | Observability SaaS: Network & Infrastructure from **$15.75/node/month**; APM from **$27.50/service/month**; Databases from $70/instance/month; Logs from $5/GB/month | **30-day free trial** (full-featured unified SaaS environment for metrics, traces, logs, and UX monitoring) | **~$797M annual revenue** ($4.4B acquisition valuation) | Enterprises wanting agentic AI operations (Avior AI) with deterministic execution and human-in-the-loop controls |
+| **[Grafana Cloud](https://grafana.com/)** | Pro: **$19/month** platform fee (includes 2,232 host-hours & 37,944 container-hours), then **$0.01/host-hour** & $0.0007/container-hour; Enterprise from **$25,000+/yr** | **Free Forever**: **10,000 active metric series**, **50 GB each** for logs/traces/profiles/mo, **14-day retention**, **3 active users**, 1 stack | **~$600M+ ARR** (~$9B valuation, Grafana Labs) | Teams standardized on Prometheus/OpenTelemetry wanting managed Grafana with granular host/container billing |
+| **[LogicMonitor](https://www.logicmonitor.com/)** | Hybrid Unit (HU): LM Essentials **$16–$19/HU/month**; LM Advanced **$27–$37/HU/month**; LM Signature + Edwin AI **$50–$53/HU/month** | **15-day free trial** (non-production evaluation of platform features and integrations) | **~$500M+ ARR** (~$2.4B valuation) | Organizations wanting flexible Hybrid Units across on-prem, cloud, and Kubernetes with tiered AI allowances |
+| **[New Relic](https://newrelic.com/)** | **$0.40/GB** (Original) or **$0.60/GB** (Data Plus) beyond free tier; Full platform users **$99–$349/user/month** (Pro/Enterprise can switch to no-seat consumption) | **Free Forever**: **100 GB/month** data ingest (metrics, events, logs, traces), **1 full platform user**, unlimited basic users, 500 synthetic checks | **$6.5B valuation** (take-private by Francisco Partners & TPG) | Enterprises standardizing on OpenTelemetry wanting cross-cloud visibility with predictable ingest costs |
 
 
 
-- **[Dynatrace](https://www.dynatrace.com/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Commitment-based platform pricing with host-level granularity**—**Infrastructure Monitoring at $0.04/hour for any size host** (includes process, disk, memory, and network analysis; 4.4M custom metric data points included) . **Foundation & Discovery at $0.01/hour** covers basic host health, topology detection, and filesystem/OS services monitoring . **Full-Stack Monitoring at $0.01 per memory-GiB-hour** adds APM, root-cause analysis, code-level profiling, and Kubernetes Platform Monitoring . **Containers**: **$0.002/hour per pod** (Kubernetes metrics and events included with Full-Stack) . **Best for**: enterprises wanting infrastructure observability integrated with full-stack APM under a single annual commitment.
+Sorted by GitHub star count (descending):
 
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub Repo stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+  **Self-hosted monitoring tool**—clean, reactive UI supporting HTTP(s), TCP, Ping, DNS, Docker containers, and push notifications across 90+ services. **Best for**: lightweight uptime and endpoint availability monitoring.
 
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub Repo stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+  **Per-second real-time infrastructure monitoring**—zero-configuration auto-detection with hundreds of built-in collectors and instant interactive dashboards. **Best for**: deep, high-resolution host and container troubleshooting.
 
-- **[Datadog](https://www.datadoghq.com/)**  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  **Open-source analytics and visualization platform**—query, visualize, alert on, and understand metrics, logs, and traces across Prometheus, VictoriaMetrics, SQL, and cloud data sources. **Best for**: unified dashboards on top of collected telemetry.
 
-  **Host-based infrastructure monitoring with two billing plans**—**High Watermark Plan (HWMP)** bills on the 99th percentile of hourly host counts, excluding the top 1% to reduce spike impact; **Hybrid Monthly/Hourly Plan (MHP)** commits to a monthly minimum with hourly billing above . **What counts**: hosts (physical/virtual OS instances), containers (billed per fractional container-hour, sampled every 5 minutes), custom metrics (unique metric name + host ID + tags), devices (physical sensors), and AWS Fargate tasks . **Best for**: cloud-native teams wanting granular host/container billing with broad integration coverage.
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub Repo stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  **Cloud-native metrics standard**—pull-based time-series collection, PromQL query language, Alertmanager integration, and native OTLP ingest in 3.x. **Best for**: Kubernetes, containers, and dynamic microservices.
 
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub Repo stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  **Fast, cost-effective time-series database and monitoring solution**—drop-in Prometheus-compatible long-term storage with high compression and PromQL/MetricsQL support. **Best for**: scaling Prometheus metrics with lower RAM/disk footprint.
 
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub Repo stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+  **Plugin-driven server agent**—lightweight Go binary with 300+ input/output plugins for collecting system, database, IoT, and network metrics. **Best for**: flexible metric collection pipelines into any TSDB or message bus.
 
-- **[New Relic](https://newrelic.com/)**  
+- **[Prometheus node_exporter](https://github.com/prometheus/node_exporter)** [![GitHub Repo stars](https://img.shields.io/github/stars/prometheus/node_exporter?style=social&color=white)](https://github.com/prometheus/node_exporter/stargazers)  
+  **Hardware and OS metrics exporter for Prometheus**—exposes CPU, memory, disk, network, and kernel metrics at `/metrics`. **Best for**: Linux/Unix host-level metrics in Prometheus stacks.
 
-  **Unified telemetry with per-GB ingest pricing**—**100 GB/month free**, then **$0.40/GB original** or **$0.60/GB Data Plus** . **User pricing**: Full platform users **$99–$349/user** depending on edition; Pro and Enterprise can switch to **full consumption pricing with no user licenses** . **Infrastructure capabilities**: hosts, Kubernetes, containers, cloud services, eBPF-based network metrics (no-code eBPF for Kubernetes), and OpenTelemetry-first instrumentation . **Best for**: enterprises standardizing on OpenTelemetry wanting cross-cloud infrastructure visibility with predictable ingest costs.
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub Repo stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+  **Vendor-agnostic telemetry pipeline**—receives, processes, and exports metrics, logs, and traces in OTLP and dozens of third-party formats. **Best for**: standardizing observability pipelines without vendor lock-in.
 
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub Repo stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+  **All-in-one open-source monitoring platform**—AGPLv3, agents (push/pull), SNMP, IPMI, Low-Level Discovery, native HA, and native OpenTelemetry support in 8.0 LTS. **Best for**: traditional IT fleets, servers, network gear, and VMs.
 
+- **[Checkmk](https://github.com/Checkmk/checkmk)** [![GitHub Repo stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
+  **Enterprise-grade infrastructure & application monitoring**—automatic discovery on a Nagios-compatible engine with thousands of check plugins. **Best for**: small-to-large infrastructures wanting fast, template-driven setup.
 
-- **[Grafana Cloud](https://grafana.com/)**  
+- **[Icinga 2](https://github.com/Icinga/icinga2)** [![GitHub Repo stars](https://img.shields.io/github/stars/Icinga/icinga2?style=social&color=white)](https://github.com/Icinga/icinga2/stargazers)  
+  **Scalable open-source monitoring system**—checks host/network availability, notifies on outages, and supports distributed master-satellite-agent topologies. **Best for**: teams wanting a modern, extensible Nagios-compatible monitoring engine.
 
-  **Managed LGTM stack with per-host-hour and per-container-hour pricing**—**Kubernetes Monitoring at $0.01/host hour** (max $7.20/month if active entire month) and **$0.0007/container hour** (max $0.50/month) . **Platform fee $19/month** includes **2,232 host hours and 37,944 container hours** then pay-as-you-go . **Application Observability at $0.025/host hour** (max $18/host) with 50 GB ingest included . **Database Observability at $0.07/host hour** (~$51/host) . **Best for**: teams standardized on Prometheus/OpenTelemetry wanting managed Grafana with granular host/container billing.
-
-
-
-- **[LogicMonitor](https://www.logicmonitor.com/)**  
-
-  **Hybrid Unit (HU) licensing across three packages**—**LM Essentials** (foundational observability, 20 AI credits per HU), **LM Advanced** ($27/HU, 75 AI credits, Dynamic Service Insights, Automated Diagnostics and Remediation, LM Uptime), **LM Signature + Edwin AI** ($53/HU, 150 AI credits, full incident workflow automation) . **HU equivalents**: 1 on-prem resource = 1 HU; 1 cloud IaaS instance = 1 HU; **7 cloud PaaS resources = 1 HU**; **7 Kubernetes pods = 1 HU** (pods, not nodes) . **Best for**: organizations wanting flexible hybrid resource units across on-prem, cloud, and Kubernetes with tiered AI allowances.
-
-
-
-- **[SolarWinds](https://www.solarwinds.com/)**  
-
-  **AI-powered observability with Avior agentic AI**—standalone goal-oriented AI system that coordinates specialized agents, tracks progress toward measurable outcomes, and diagnoses issues across hybrid digital ecosystems . **AI Assistant** (formerly SW1) provides conversational, agentic AI for daily operations—summarizing outages, gathering diagnostics, identifying probable root causes, and suggesting remediation . **AI by Design framework**: transparent reasoning, controlled autonomy, granular audit trails, automated rollback, data masking, and least-privilege tool access . **Best for**: enterprises wanting agentic AI operations with deterministic execution frameworks and human-in-the-loop controls.
-
-
-
-- **[Site24x7](https://www.site24x7.com/)**  
-
-  **Comprehensive monitoring with website uptime, server monitoring, and application performance**—positioned for SMBs and MSPs needing infrastructure and application visibility in one platform.
-
-
-
-## Open-Source GitHub Projects
+- **[Nagios Core](https://github.com/NagiosEnterprises/nagioscore)** [![GitHub Repo stars](https://img.shields.io/github/stars/NagiosEnterprises/nagioscore?style=social&color=white)](https://github.com/NagiosEnterprises/nagioscore/stargazers)  
+  **Classic check-based monitoring engine**—thousands of community plugins; Nagios XI (commercial) adds a web interface and configuration wizards. **Best for**: legacy environments already invested in Nagios plugins.
 
 
 
@@ -137,7 +154,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -155,7 +172,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -177,9 +194,22 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Infrastructure-Observability&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Infrastructure-Observability&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Infrastructure-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Infrastructure-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Infrastructure-Observability**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your SRE, DevOps, and infrastructure teams
+
+☕ You can also support my work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**.
+
 ---
-
-
 
 **Made for infrastructure engineers, SREs, and IT operations teams evaluating infrastructure observability and monitoring infrastructure.**  
 
