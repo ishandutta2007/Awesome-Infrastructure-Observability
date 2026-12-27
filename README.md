@@ -68,7 +68,7 @@ The IT Infrastructure Monitoring (ITIM) market is estimated at **$6.98B–$9.31B
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub Repo stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   **Self-hosted monitoring tool**—clean, reactive UI supporting HTTP(s), TCP, Ping, DNS, Docker containers, and push notifications across 90+ services. **Best for**: lightweight uptime and endpoint availability monitoring.
